@@ -112,8 +112,22 @@ function showPokemon(){
 
 /*
 Oppgave 4)
-Denne koden er en array med dyr og en funksjon som returnerer et av dyrene i arrayet basert på 2 verdier gitt. Til slutt er det en console.log som skriver ut til loggen, svaret på funksjonen der value1 = 0 og value2 = 5. 
-Funksjonen bruker en if statement til å sjekke om value1 er større eller er lik 0 og om value2 er mindre enn 5, begge må være true siden &&. Hvis begge er true så returnerer funksjonen dyret i arrayet på plassen til value1. Hvis en eller begge av disse er false vil den gå til else der funksjonen prøver å returnere dyret i posisjonen i arrayet til value2. 
-For eksempel vil doSomething(1, 4) returnere Mouse siden value1 er større enn 0 og value2 er mindre enn 5 og da vises dyret i posisjon 1 i arrayer som er Mouse. Grunnen til at det er mouse og ikke Cat som er 1 selv om at Cat er først er fordi array starter alltid på 0. 
-Derfor ville eksempelet gitt med "console.log(doSomething(0, 5));" gi en error. Value1 er lik 0 så den er true men value 2 er ikke mindre enn 5 så da går den over til else og prøver å vise dyret i posisjonen til value2 i arrayet som er 5. Arrayet har bare 5 dyr i seg så Cat er 0 og den siste i arrayet, Parrot er 4. Det er ingenting i posisjon 5 i arrayet og man vil da få en error.
+Denne koden er en array med dyr og en funksjon som returnerer et av dyrene i arrayet basert på
+2 verdier gitt. Til slutt er det en console.log som skriver ut til loggen, svaret på funksjonen der
+value1 = 0 og value2 = 5. 
+
+Funksjonen bruker en if statement til å sjekke om value1 er større eller er lik 0 og om value2 er 
+mindre enn 5, begge må være true siden &&. Hvis begge er true så returnerer funksjonen dyret i 
+arrayet på plassen til value1. Hvis en eller begge av disse er false vil den gå til else der 
+funksjonen prøver å returnere dyret i posisjonen i arrayet til value2. 
+
+For eksempel vil doSomething(1, 4) returnere Mouse siden value1 er større enn 0 og value2 er mindre 
+enn 5 og da vises dyret i posisjon 1 i arrayer som er Mouse. Grunnen til at det er mouse og ikke 
+Cat som er 1 selv om at Cat er først er fordi array starter alltid på 0. 
+
+Derfor ville eksempelet gitt med "console.log(doSomething(0, 5));" skrive ut undefined. Value1 er 
+lik 0 så den er true men value2 er ikke mindre enn 5 så da går den over til else og prøver å vise 
+dyret i posisjonen til value2 i arrayet som er 5. Arrayet har bare 5 dyr i seg så Cat er 0 og den 
+siste i arrayet, Parrot er 4. Det er ingenting i posisjon 5 i arrayet og man vil da få undefined
+skrevet ut til log.
 */
