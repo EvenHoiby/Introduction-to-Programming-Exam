@@ -9,7 +9,7 @@ To try it, download exam.html and exam.js to the same folder and open exam.html 
 
 What I fixed from the exam submission:
 
-Task 1: I wrote box.style.left instead of boxDiv.style.left, so the box never moved.
+Task 1: I wrote box.style.left instead of boxDiv.style.left, so the box never moved. I also added position: relative so that the box is able to move.
 
 Task 3: I used = instead of === in the if statement, which breaks the whole script. The `<b>` tag in the heading was also not closed.
 
