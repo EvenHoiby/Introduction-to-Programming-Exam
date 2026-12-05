@@ -1,2 +1,2 @@
 # IntroTilProgrammeringEksamen
-Min besvarelse på eksamen i introduksjon til programmering (JavaScript), Høyskolen Kristiania høst 2026.
+My exam submission for Intro to Programming (JavaScript) at Kristiania University, fall 2026.
